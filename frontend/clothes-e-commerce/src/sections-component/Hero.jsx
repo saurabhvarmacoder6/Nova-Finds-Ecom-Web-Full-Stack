@@ -1,98 +1,288 @@
+import img1 from "../img/img-1.png";
 import img2 from "../img/img-2.png";
-import {ArrowRight} from "lucide-react";
 
-function Hero() {
+const Hero = () => {
   return (
-    <section className="relative overflow-hidden bg-linear-to-r from-stone-100 via-zinc-200 to-gray-400">
+    <section className="relative overflow-hidden bg-[#f7f7f7] ">
 
-      {/* Background Blur */}
-      <div className="absolute -left-32 top-10 h-60 w-60 rounded-full bg-red-300/20 blur-3xl"></div>
-      <div className="absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-black/10 blur-3xl"></div>
+      {/* Background Shapes */}
 
-      <div className="max-w-7xl mx-auto flex items-center gap-1 justify-between px-4 sm:px-8 md:px-10 lg:px-14 py-10 lg:py-16">
+      <div className="absolute -top-40 -left-32 w-125 h-125 rotate-45 bg-white opacity-80"></div>
+       
 
-        {/* Left */}
-        <div className="w-1/2 space-y-3 sm:space-y-4 lg:space-y-6">
+      <div className="absolute -bottom-62.5 -right-37.5 w-137.5 h-137.5 rotate-45 bg-white opacity-80"></div>
 
-          <p className="text-xs sm:text-sm md:text-base font-semibold uppercase tracking-wider">
-            <span><ArrowRight className="inline-block h-5" /></span> Big Fashion Sale
+      {/* Container */}
+
+      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 py-16">
+
+        {/* Heading */}
+
+        <div className="text-center">
+
+          <p className="uppercase tracking-[5px] text-gray-500 text-xs md:text-sm">
+            Premium Fashion Collection
           </p>
 
-          <h1 className="font-black leading-tight tracking-tight
-            text-2xl
-            sm:text-3xl
-            md:text-4xl
-            lg:text-5xl
-            xl:text-6xl">
+          <h1
+            className="
+            mt-5
+            font-bold
+            text-gray-900
+            leading-tight
 
-            <span className="sm:flex hidden">Limited Time Offer!</span>
-            Up to 50% Off
-
+            text-4xl
+            sm:text-5xl
+            md:text-6xl
+            lg:text-7xl
+            "
+          >
+            Elevate Your Everyday{" "}
+            <span className="font-light">
+              Style
+            </span>
           </h1>
 
-          <p className="text-gray-600 max-w-md
-            text-xs
-            sm:text-sm
-            md:text-base
-            lg:text-lg">
+        </div>
 
-            Shop now and save
-            <span className="sm:flex hidden"> big on best-selling products.
-              Discover premium clothing with unbeatable prices.</span>.
+        {/* Laptop */}
 
+        <div
+          className="
+          relative
+          flex
+          justify-center
+          items-center
+
+          mt-10
+          md:mt-16
+          "
+        >
+
+          {/* Front Laptop */}
+
+          <img
+            src={img2}
+            alt=""
+            className="
+            relative
+            z-20
+
+            w-62.5
+            sm:w-85
+            md:w-117.5
+            lg:w-155
+
+            drop-shadow-[0_30px_40px_rgba(0,0,0,.25)]
+            "
+          />
+
+          {/* Left Feature */}
+
+          <div
+            className="
+            hidden
+            lg:block
+
+            absolute
+
+            left-0
+            top-24
+            "
+          >
+
+            <div className="flex items-center gap-3">
+
+              <div className="w-10 h-10 rounded-full border-2 border-violet-500 flex items-center justify-center">
+
+                ⚡
+
+              </div>
+
+              <div>
+
+                <h3 className="font-semibold text-gray-800">
+                  Premium Quality
+                </h3>
+
+                <p className="text-gray-500 text-sm">
+                  Soft & Durable Fabric
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          {/* Right Feature */}
+
+          <div
+            className="
+            hidden
+            lg:block
+
+            absolute
+
+            right-0
+            bottom-12
+            "
+          >
+
+            <div className="flex items-center gap-3">
+
+              <div className="w-10 h-10 rounded-full border-2 border-violet-500 flex items-center justify-center">
+
+                🥼
+
+              </div>
+
+              <div>
+
+                <h3 className="font-semibold text-gray-800">
+                  Latest Fashion Trends
+                </h3>
+
+                <p className="text-gray-500 text-sm">
+                  Designed For Everyday Comfort
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        {/* Mobile Features */}
+
+        <div className="grid md:grid-cols-2 grid-col-1 gap-6 mt-10 lg:hidden">
+
+          <div className="bg-white rounded-2xl p-5 shadow-lg">
+
+            <h3 className="font-semibold">
+              ⚡  Premium Quality
+            </h3>
+
+            <p className="text-gray-500 text-sm mt-2">
+              Soft & Durable Fabric
+            </p>
+
+          </div>
+
+          <div className="bg-white rounded-2xl p-5 shadow-lg">
+
+            <h3 className="font-semibold">
+              🥼 Latest Fashion Trends
+            </h3>
+
+            <p className="text-gray-500 text-sm mt-2">
+              Designed For Everyday Comfort
+            </p>
+
+          </div>
+
+        </div>
+
+        {/* Description */}
+
+        <div className="text-center md:flex hidden mt-12">
+
+          <p
+            className="
+            text-gray-600
+
+            max-w-2xl
+            mx-auto
+
+            text-base
+            md:text-lg
+            "
+          >
+            Discover premium clothing crafted for comfort, confidence, and modern everyday style. Shop the latest collection made to fit every occasion.
           </p>
 
-          <button className="
-        bg-black
-        text-white
-          rounded-full
-          text-sm
-          sm:text-base
-          px-6
-          py-3
-          md:px-8
-          md:py-4
-          font-semibold
-          transition-all
-          duration-300
-          hover:scale-105
-        hover:bg-zinc-800
- ">
+        </div>
+        <div
+          className="
+mt-10
+
+flex
+flex-col
+sm:flex-row
+
+justify-center
+
+gap-5
+"
+        >
+
+          <button
+            className="
+group
+
+rounded-full
+
+bg-black
+
+px-8
+
+py-4
+
+font-semibold
+
+text-white
+
+transition-all
+
+duration-300
+
+hover:scale-105
+
+hover:shadow-[0_15px_40px_rgba(0,0,0,.25)]
+"
+          >
 
             Shop Now
+
+            <span className="ml-2 duration-300 group-hover:ml-4">
+              →
+            </span>
+
+          </button>
+
+          <button
+            className="
+rounded-full
+
+border
+
+border-gray-300
+
+bg-white
+
+px-8
+
+py-4
+
+font-semibold
+
+transition
+
+hover:bg-gray-100
+"
+          >
+
+            Explore Collection
 
           </button>
 
         </div>
-
-        {/* Right */}
-
-        <div className="w-1/2 flex justify-center">
-
-          <img
-            src={img2}
-            alt="Hero"
-            className="
-              w-44
-              sm:w-60
-              md:w-72
-              lg:w-105
-              xl:w-110
-              object-contain
-              drop-shadow-2xl
-              hover:scale-105
-              transition-all
-              duration-500
-              
-            "
-          />
-
-        </div>
-
       </div>
 
     </section>
   );
-}
+};
 
 export default Hero;
